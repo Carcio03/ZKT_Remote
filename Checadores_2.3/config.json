@@ -1,0 +1,6 @@
+{
+  "id_checador": "2",
+  "ip_checador": "10.1.59.151",
+  "log_file": "sincronizacion_log.txt",
+  "timeout": 180
+}

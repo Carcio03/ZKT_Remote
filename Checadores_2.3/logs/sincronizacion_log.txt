@@ -1,0 +1,670 @@
+[2025-10-17 08:22:00] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 08:22:00] 🚀 Iniciando sincronización...
+[2025-10-17 08:22:00] 📤 Enviando ID del checador al servidor: 7
+[2025-10-17 08:22:02] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-17 08:22:02] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 08:22:04] Intentando conectar a 10.1.59.73
+[2025-10-17 08:22:04] Usuarios en el dispositivo: 3
+[2025-10-17 08:22:04] ✅ Se extrajeron 26 registros de los últimos 365 días.
+[2025-10-17 08:22:04] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 08:22:04] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 08:22:04] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2574}
+[2025-10-17 08:22:04] ✅ Sincronización completada.
+
+[2025-10-17 08:22:04] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 08:32:44] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 08:32:44] 🚀 Iniciando sincronización...
+[2025-10-17 08:32:44] 📤 Enviando ID del checador al servidor: 2
+[2025-10-17 08:32:44] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 365}
+[2025-10-17 08:32:44] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 08:32:45] Intentando conectar a 10.1.59.151
+[2025-10-17 08:32:45] Usuarios en el dispositivo: 157
+[2025-10-17 08:32:47] ✅ Se extrajeron 1662 registros de los últimos 365 días.
+[2025-10-17 08:32:47] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 08:32:48] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 08:32:48] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":171186}
+[2025-10-17 08:32:48] ✅ Sincronización completada.
+
+[2025-10-17 08:32:48] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 08:35:24] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 08:35:24] 🚀 Iniciando sincronización...
+[2025-10-17 08:35:24] 📤 Enviando ID del checador al servidor: 2
+[2025-10-17 08:35:24] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 365}
+[2025-10-17 08:35:24] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 08:35:24] Intentando conectar a 10.1.59.151
+[2025-10-17 08:35:25] Usuarios en el dispositivo: 157
+[2025-10-17 08:35:27] ✅ Se extrajeron 1663 registros de los últimos 365 días.
+[2025-10-17 08:35:27] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 08:35:28] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 08:35:28] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":171289}
+[2025-10-17 08:35:28] ✅ Sincronización completada.
+
+[2025-10-17 08:35:28] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 08:36:21] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 08:36:21] 🚀 Iniciando sincronización...
+[2025-10-17 08:36:21] 📤 Enviando ID del checador al servidor: 7
+[2025-10-17 08:36:21] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-17 08:36:21] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 08:36:21] Intentando conectar a 10.1.59.73
+[2025-10-17 08:36:21] Usuarios en el dispositivo: 3
+[2025-10-17 08:36:22] ✅ Se extrajeron 26 registros de los últimos 365 días.
+[2025-10-17 08:36:22] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 08:36:22] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 08:36:22] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2574}
+[2025-10-17 08:36:22] ✅ Sincronización completada.
+
+[2025-10-17 08:36:22] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 08:36:49] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 08:36:49] 🚀 Iniciando sincronización...
+[2025-10-17 08:36:49] 📤 Enviando ID del checador al servidor: 7
+[2025-10-17 08:36:49] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-17 08:36:49] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 08:36:49] Intentando conectar a 10.1.59.73
+[2025-10-17 08:36:50] Usuarios en el dispositivo: 3
+[2025-10-17 08:36:50] ✅ Se extrajeron 26 registros de los últimos 365 días.
+[2025-10-17 08:36:50] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 08:36:50] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 08:36:50] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2574}
+[2025-10-17 08:36:50] ✅ Sincronización completada.
+
+[2025-10-17 08:36:50] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 12:21:23] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 12:21:23] 🚀 Iniciando sincronización...
+[2025-10-17 12:21:23] 📤 Enviando ID del checador al servidor: 7
+[2025-10-17 12:21:23] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-17 12:21:23] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 12:21:25] Intentando conectar a 10.1.59.73
+[2025-10-17 12:21:25] Usuarios en el dispositivo: 3
+[2025-10-17 12:21:25] ✅ Se extrajeron 28 registros de los últimos 365 días.
+[2025-10-17 12:21:25] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 12:21:25] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 12:21:25] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2772}
+[2025-10-17 12:21:25] ✅ Sincronización completada.
+
+[2025-10-17 12:21:25] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-17 12:28:40] 🚀 Iniciando ciclo de sincronización...
+[2025-10-17 12:28:40] 🚀 Iniciando sincronización...
+[2025-10-17 12:28:40] 📤 Enviando ID del checador al servidor: 7
+[2025-10-17 12:28:40] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-17 12:28:40] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-17 12:28:40] Intentando conectar a 10.1.59.73
+[2025-10-17 12:28:40] Usuarios en el dispositivo: 3
+[2025-10-17 12:28:41] ✅ Se extrajeron 28 registros de los últimos 365 días.
+[2025-10-17 12:28:41] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-17 12:28:41] ✅ Registros enviados correctamente al servidor.
+[2025-10-17 12:28:41] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2772}
+[2025-10-17 12:28:41] ✅ Sincronización completada.
+
+[2025-10-17 12:28:41] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-20 09:51:54] 🚀 Iniciando ciclo de sincronización...
+[2025-10-20 09:51:54] 🚀 Iniciando sincronización...
+[2025-10-20 09:51:54] 📤 Enviando ID del checador al servidor: 1
+[2025-10-20 09:51:54] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 365}
+[2025-10-20 09:51:54] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-20 09:51:55] Intentando conectar a 10.1.59.150
+[2025-10-20 09:51:58] Usuarios en el dispositivo: 189
+[2025-10-20 09:53:10] ✅ Se extrajeron 27059 registros de los últimos 365 días.
+[2025-10-20 09:53:10] 💾 Copia local guardada en ultimo_envio.json
+[2025-10-20 09:53:15] ✅ Registros enviados correctamente al servidor.
+[2025-10-20 09:53:15] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2785683}
+[2025-10-20 09:53:15] ✅ Sincronización completada.
+
+[2025-10-20 09:53:15] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-20 10:01:29] 🚀 Iniciando ciclo de sincronización...
+[2025-10-20 10:01:29] 🚀 Iniciando sincronización...
+[2025-10-20 10:01:29] 📤 Enviando ID del checador al servidor: 2
+[2025-10-20 10:01:29] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 365}
+[2025-10-20 10:01:29] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-20 10:01:29] Intentando conectar a 10.1.59.151
+[2025-10-20 10:01:29] Usuarios en el dispositivo: 157
+[2025-10-20 10:01:31] ✅ Se extrajeron 1659 registros de los últimos 365 días.
+[2025-10-20 10:01:31] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-10-20 10:01:32] ✅ Registros enviados correctamente al servidor.
+[2025-10-20 10:01:32] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":170877}
+[2025-10-20 10:01:32] ✅ Sincronización completada.
+
+[2025-10-20 10:01:32] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-10-20 10:02:03] 🚀 Iniciando ciclo de sincronización...
+[2025-10-20 10:02:03] 🚀 Iniciando sincronización...
+[2025-10-20 10:02:03] 📤 Enviando ID del checador al servidor: 7
+[2025-10-20 10:02:03] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-10-20 10:02:03] ✅ Servidor activo. Días a recuperar: 365
+[2025-10-20 10:02:03] Intentando conectar a 10.1.59.73
+[2025-10-20 10:02:03] Usuarios en el dispositivo: 3
+[2025-10-20 10:02:03] ✅ Se extrajeron 28 registros de los últimos 365 días.
+[2025-10-20 10:02:03] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-10-20 10:02:03] ✅ Registros enviados correctamente al servidor.
+[2025-10-20 10:02:03] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":2772}
+[2025-10-20 10:02:03] ✅ Sincronización completada.
+
+[2025-10-20 10:02:03] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-11-26 11:43:58] 🚀 Iniciando ciclo de sincronización...
+[2025-11-26 11:43:58] 🚀 Iniciando sincronización...
+[2025-11-26 11:43:58] 📤 Enviando ID del checador al servidor: 7
+[2025-11-26 11:43:59] 📥 Respuesta del servidor: {'id_checador': '7', 'conexion': '1', 'dias': 365}
+[2025-11-26 11:43:59] ✅ Servidor activo. Días a recuperar: 365
+[2025-11-26 11:44:00] Intentando conectar a 10.1.59.73
+[2025-11-26 11:47:33] 🛑 Sincronización detenida manualmente por el usuario.
+[2025-11-26 11:47:48] 🚀 Iniciando ciclo de sincronización...
+[2025-11-26 11:47:48] 🚀 Iniciando sincronización...
+[2025-11-26 11:47:48] 📤 Enviando ID del checador al servidor: 1
+[2025-11-26 11:47:48] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 365}
+[2025-11-26 11:47:48] ✅ Servidor activo. Días a recuperar: 365
+[2025-11-26 11:47:48] Intentando conectar a 10.1.59.150
+[2025-11-26 11:47:50] Usuarios en el dispositivo: 189
+[2025-11-26 11:49:13] ✅ Se extrajeron 26960 registros de los últimos 365 días.
+[2025-11-26 11:49:13] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-11-26 11:49:43] ❌ Error al enviar los registros: HTTPConnectionPool(host='186.96.132.100', port=80): Read timed out. (read timeout=30)
+[2025-11-26 11:49:43] ✅ Sincronización completada.
+
+[2025-11-26 11:49:43] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-11-26 11:57:16] 🚀 Iniciando ciclo de sincronización...
+[2025-11-26 11:57:16] 🚀 Iniciando sincronización...
+[2025-11-26 11:57:16] 📤 Enviando ID del checador al servidor: 1
+[2025-11-26 11:57:16] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 150}
+[2025-11-26 11:57:16] ✅ Servidor activo. Días a recuperar: 150
+[2025-11-26 11:57:16] Intentando conectar a 10.1.59.150
+[2025-11-26 11:57:19] Usuarios en el dispositivo: 189
+[2025-11-26 11:58:35] ✅ Se extrajeron 11502 registros de los últimos 150 días.
+[2025-11-26 11:58:35] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-11-26 11:58:45] ✅ Registros enviados correctamente al servidor.
+[2025-11-26 11:58:45] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":1184239}
+[2025-11-26 11:58:45] ✅ Sincronización completada.
+
+[2025-11-26 11:58:45] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-11-26 12:03:46] 🚀 Iniciando ciclo de sincronización...
+[2025-11-26 12:03:46] 🚀 Iniciando sincronización...
+[2025-11-26 12:03:46] 📤 Enviando ID del checador al servidor: 2
+[2025-11-26 12:03:46] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 365}
+[2025-11-26 12:03:46] ✅ Servidor activo. Días a recuperar: 365
+[2025-11-26 12:03:46] Intentando conectar a 10.1.59.151
+[2025-11-26 12:03:46] Usuarios en el dispositivo: 157
+[2025-11-26 12:03:49] ✅ Se extrajeron 1666 registros de los últimos 365 días.
+[2025-11-26 12:03:49] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-11-26 12:03:52] ✅ Registros enviados correctamente al servidor.
+[2025-11-26 12:03:52] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":171598}
+[2025-11-26 12:03:52] ✅ Sincronización completada.
+
+[2025-11-26 12:03:52] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-12-02 08:54:50] 🚀 Iniciando ciclo de sincronización...
+[2025-12-02 08:54:50] 🚀 Iniciando sincronización...
+[2025-12-02 08:54:50] 📤 Enviando ID del checador al servidor: 2
+[2025-12-02 08:54:56] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 15}
+[2025-12-02 08:54:56] ✅ Servidor activo. Días a recuperar: 15
+[2025-12-02 08:54:58] Intentando conectar a 10.1.59.151
+[2025-12-02 08:54:58] Usuarios en el dispositivo: 157
+[2025-12-02 08:55:00] ✅ Se extrajeron 85 registros de los últimos 15 días.
+[2025-12-02 08:55:00] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-12-02 08:55:01] ✅ Registros enviados correctamente al servidor.
+[2025-12-02 08:55:01] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":8755}
+[2025-12-02 08:55:01] ✅ Sincronización completada.
+
+[2025-12-02 08:55:01] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-12-02 08:55:13] 🚀 Iniciando ciclo de sincronización...
+[2025-12-02 08:55:13] 🚀 Iniciando sincronización...
+[2025-12-02 08:55:13] 📤 Enviando ID del checador al servidor: 1
+[2025-12-02 08:55:13] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 15}
+[2025-12-02 08:55:13] ✅ Servidor activo. Días a recuperar: 15
+[2025-12-02 08:55:13] Intentando conectar a 10.1.59.150
+[2025-12-02 08:55:15] Usuarios en el dispositivo: 189
+[2025-12-02 08:56:23] ✅ Se extrajeron 1129 registros de los últimos 15 días.
+[2025-12-02 08:56:23] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-12-02 08:56:26] ✅ Registros enviados correctamente al servidor.
+[2025-12-02 08:56:26] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":116242}
+[2025-12-02 08:56:26] ✅ Sincronización completada.
+
+[2025-12-02 08:56:26] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-12-19 10:50:44] 🚀 Iniciando ciclo de sincronización...
+[2025-12-19 10:50:44] 🚀 Iniciando sincronización...
+[2025-12-19 10:50:44] 📤 Enviando ID del checador al servidor: 1
+[2025-12-19 10:50:45] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 30}
+[2025-12-19 10:50:45] ✅ Servidor activo. Días a recuperar: 30
+[2025-12-19 10:50:47] Intentando conectar a 10.1.59.150
+[2025-12-19 10:53:24] 🚀 Iniciando ciclo de sincronización...
+[2025-12-19 10:53:24] 🚀 Iniciando sincronización...
+[2025-12-19 10:53:24] 📤 Enviando ID del checador al servidor: 1
+[2025-12-19 10:53:24] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 30}
+[2025-12-19 10:53:24] ✅ Servidor activo. Días a recuperar: 30
+[2025-12-19 10:53:24] Intentando conectar a 10.1.59.150
+[2025-12-19 10:56:58] ❌ Error al conectar o leer datos: timed out
+[2025-12-19 10:56:58] ⚠️ No hay registros para enviar.
+[2025-12-19 10:56:58] ✅ Sincronización completada.
+
+[2025-12-19 10:56:58] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-12-19 10:57:27] 🚀 Iniciando ciclo de sincronización...
+[2025-12-19 10:57:27] 🚀 Iniciando sincronización...
+[2025-12-19 10:57:27] 📤 Enviando ID del checador al servidor: 2
+[2025-12-19 10:57:27] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 30}
+[2025-12-19 10:57:27] ✅ Servidor activo. Días a recuperar: 30
+[2025-12-19 10:57:27] Intentando conectar a 10.1.59.151
+[2025-12-19 10:57:28] Usuarios en el dispositivo: 157
+[2025-12-19 10:57:30] ✅ Se extrajeron 169 registros de los últimos 30 días.
+[2025-12-19 10:57:30] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-12-19 10:57:30] ✅ Registros enviados correctamente al servidor.
+[2025-12-19 10:57:30] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":17407}
+[2025-12-19 10:57:30] ✅ Sincronización completada.
+
+[2025-12-19 10:57:30] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2025-12-19 10:57:45] 🚀 Iniciando ciclo de sincronización...
+[2025-12-19 10:57:45] 🚀 Iniciando sincronización...
+[2025-12-19 10:57:45] 📤 Enviando ID del checador al servidor: 1
+[2025-12-19 10:57:45] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 30}
+[2025-12-19 10:57:45] ✅ Servidor activo. Días a recuperar: 30
+[2025-12-19 10:57:45] Intentando conectar a 10.1.59.150
+[2025-12-19 11:01:03] 🚀 Iniciando ciclo de sincronización...
+[2025-12-19 11:01:03] 🚀 Iniciando sincronización...
+[2025-12-19 11:01:03] 📤 Enviando ID del checador al servidor: 1
+[2025-12-19 11:01:03] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 30}
+[2025-12-19 11:01:03] ✅ Servidor activo. Días a recuperar: 30
+[2025-12-19 11:01:03] Intentando conectar a 10.1.59.150
+[2025-12-19 11:01:06] Usuarios en el dispositivo: 189
+[2025-12-19 11:02:28] ✅ Se extrajeron 2260 registros de los últimos 30 días.
+[2025-12-19 11:02:28] 💾 Copia local guardada en envio\ultimo_envio.json
+[2025-12-19 11:02:29] ✅ Registros enviados correctamente al servidor.
+[2025-12-19 11:02:29] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":232691}
+[2025-12-19 11:02:29] ✅ Sincronización completada.
+
+[2025-12-19 11:02:29] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-05 11:20:53] 🚀 Iniciando ciclo de sincronización...
+[2026-01-05 11:20:53] 🚀 Iniciando sincronización...
+[2026-01-05 11:20:53] 📤 Enviando ID del checador al servidor: 1
+[2026-01-05 11:20:53] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 30}
+[2026-01-05 11:20:53] ✅ Servidor activo. Días a recuperar: 30
+[2026-01-05 11:20:55] Intentando conectar a 10.1.59.150
+[2026-01-05 11:20:57] Usuarios en el dispositivo: 189
+[2026-01-05 11:22:12] ✅ Se extrajeron 1297 registros de los últimos 30 días.
+[2026-01-05 11:22:12] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-05 11:22:13] ✅ Registros enviados correctamente al servidor.
+[2026-01-05 11:22:13] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":133529}
+[2026-01-05 11:22:13] ✅ Sincronización completada.
+
+[2026-01-05 11:22:13] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-05 11:22:31] 🚀 Iniciando ciclo de sincronización...
+[2026-01-05 11:22:31] 🚀 Iniciando sincronización...
+[2026-01-05 11:22:31] 📤 Enviando ID del checador al servidor: 2
+[2026-01-05 11:22:31] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 30}
+[2026-01-05 11:22:31] ✅ Servidor activo. Días a recuperar: 30
+[2026-01-05 11:22:31] Intentando conectar a 10.1.59.151
+[2026-01-05 11:22:31] Usuarios en el dispositivo: 157
+[2026-01-05 11:22:34] ✅ Se extrajeron 78 registros de los últimos 30 días.
+[2026-01-05 11:22:34] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-05 11:22:34] ✅ Registros enviados correctamente al servidor.
+[2026-01-05 11:22:34] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":8034}
+[2026-01-05 11:22:34] ✅ Sincronización completada.
+
+[2026-01-05 11:22:34] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-05 11:26:43] 🚀 Iniciando ciclo de sincronización...
+[2026-01-05 11:26:43] 🚀 Iniciando sincronización...
+[2026-01-05 11:26:43] 📤 Enviando ID del checador al servidor: 2
+[2026-01-05 11:26:43] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-01-05 11:26:43] ✅ Servidor activo. Días a recuperar: 40
+[2026-01-05 11:26:43] Intentando conectar a 10.1.59.151
+[2026-01-05 11:26:43] Usuarios en el dispositivo: 157
+[2026-01-05 11:26:46] ✅ Se extrajeron 138 registros de los últimos 40 días.
+[2026-01-05 11:26:46] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-05 11:26:46] ✅ Registros enviados correctamente al servidor.
+[2026-01-05 11:26:46] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":14214}
+[2026-01-05 11:26:46] ✅ Sincronización completada.
+
+[2026-01-05 11:26:46] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-05 11:27:03] 🚀 Iniciando ciclo de sincronización...
+[2026-01-05 11:27:03] 🚀 Iniciando sincronización...
+[2026-01-05 11:27:03] 📤 Enviando ID del checador al servidor: 1
+[2026-01-05 11:27:03] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-01-05 11:27:03] ✅ Servidor activo. Días a recuperar: 40
+[2026-01-05 11:27:03] Intentando conectar a 10.1.59.150
+[2026-01-05 11:27:05] Usuarios en el dispositivo: 189
+[2026-01-05 11:28:21] ✅ Se extrajeron 2104 registros de los últimos 40 días.
+[2026-01-05 11:28:21] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-05 11:28:23] ✅ Registros enviados correctamente al servidor.
+[2026-01-05 11:28:23] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":216620}
+[2026-01-05 11:28:23] ✅ Sincronización completada.
+
+[2026-01-05 11:28:23] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-22 11:50:07] 🚀 Iniciando ciclo de sincronización...
+[2026-01-22 11:50:07] 🚀 Iniciando sincronización...
+[2026-01-22 11:50:07] 📤 Enviando ID del checador al servidor: 1
+[2026-01-22 11:50:07] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-01-22 11:50:07] ✅ Servidor activo. Días a recuperar: 40
+[2026-01-22 11:50:09] Intentando conectar a 10.1.59.150
+[2026-01-22 11:53:43] ❌ Error al conectar o leer datos: timed out
+[2026-01-22 11:53:43] ⚠️ No hay registros para enviar.
+[2026-01-22 11:53:43] ✅ Sincronización completada.
+
+[2026-01-22 11:53:43] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-22 11:54:25] 🚀 Iniciando ciclo de sincronización...
+[2026-01-22 11:54:25] 🚀 Iniciando sincronización...
+[2026-01-22 11:54:25] 📤 Enviando ID del checador al servidor: 2
+[2026-01-22 11:54:25] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-01-22 11:54:25] ✅ Servidor activo. Días a recuperar: 40
+[2026-01-22 11:54:25] Intentando conectar a 10.1.59.151
+[2026-01-22 11:54:25] Usuarios en el dispositivo: 157
+[2026-01-22 11:54:27] ✅ Se extrajeron 140 registros de los últimos 40 días.
+[2026-01-22 11:54:27] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-22 11:54:28] ✅ Registros enviados correctamente al servidor.
+[2026-01-22 11:54:28] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":14420}
+[2026-01-22 11:54:28] ✅ Sincronización completada.
+
+[2026-01-22 11:54:28] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-01-22 12:08:51] 🚀 Iniciando ciclo de sincronización...
+[2026-01-22 12:08:51] 🚀 Iniciando sincronización...
+[2026-01-22 12:08:51] 📤 Enviando ID del checador al servidor: 1
+[2026-01-22 12:08:51] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-01-22 12:08:51] ✅ Servidor activo. Días a recuperar: 40
+[2026-01-22 12:08:51] Intentando conectar a 10.1.59.150
+[2026-01-22 12:08:54] Usuarios en el dispositivo: 189
+[2026-01-22 12:10:16] ✅ Se extrajeron 2282 registros de los últimos 40 días.
+[2026-01-22 12:10:16] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-01-22 12:10:18] ✅ Registros enviados correctamente al servidor.
+[2026-01-22 12:10:18] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":234927}
+[2026-01-22 12:10:18] ✅ Sincronización completada.
+
+[2026-01-22 12:10:18] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-03 10:11:57] 🚀 Iniciando ciclo de sincronización...
+[2026-02-03 10:11:57] 🚀 Iniciando sincronización...
+[2026-02-03 10:11:57] 📤 Enviando ID del checador al servidor: 2
+[2026-02-03 10:11:57] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-02-03 10:11:57] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-03 10:12:00] Intentando conectar a 10.1.59.151
+[2026-02-03 10:12:00] Usuarios en el dispositivo: 157
+[2026-02-03 10:12:03] ✅ Se extrajeron 154 registros de los últimos 40 días.
+[2026-02-03 10:12:03] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-03 10:12:03] ✅ Registros enviados correctamente al servidor.
+[2026-02-03 10:12:03] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":15862}
+[2026-02-03 10:12:03] ✅ Sincronización completada.
+
+[2026-02-03 10:12:03] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-03 10:12:18] 🚀 Iniciando ciclo de sincronización...
+[2026-02-03 10:12:18] 🚀 Iniciando sincronización...
+[2026-02-03 10:12:18] 📤 Enviando ID del checador al servidor: 1
+[2026-02-03 10:12:18] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-03 10:12:18] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-03 10:12:18] Intentando conectar a 10.1.59.150
+[2026-02-03 10:12:20] Usuarios en el dispositivo: 189
+[2026-02-03 10:13:43] ✅ Se extrajeron 2317 registros de los últimos 40 días.
+[2026-02-03 10:13:43] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-03 10:13:44] ✅ Registros enviados correctamente al servidor.
+[2026-02-03 10:13:44] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":238550}
+[2026-02-03 10:13:44] ✅ Sincronización completada.
+
+[2026-02-03 10:13:44] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-17 10:53:43] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 10:53:43] 🚀 Iniciando sincronización...
+[2026-02-17 10:53:43] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 10:53:43] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 10:53:43] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 10:53:46] Intentando conectar a 10.1.59.150
+[2026-02-17 10:54:20] 🛑 Sincronización detenida manualmente por el usuario.
+[2026-02-17 10:54:32] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 10:54:32] 🚀 Iniciando sincronización...
+[2026-02-17 10:54:32] 📤 Enviando ID del checador al servidor: 2
+[2026-02-17 10:54:32] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-02-17 10:54:32] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 10:54:32] Intentando conectar a 10.1.59.151
+[2026-02-17 10:54:33] Usuarios en el dispositivo: 157
+[2026-02-17 10:54:35] ✅ Se extrajeron 190 registros de los últimos 40 días.
+[2026-02-17 10:54:35] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-17 10:54:35] ✅ Registros enviados correctamente al servidor.
+[2026-02-17 10:54:35] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":19570}
+[2026-02-17 10:54:35] ✅ Sincronización completada.
+
+[2026-02-17 10:54:35] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-17 10:55:16] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 10:55:16] 🚀 Iniciando sincronización...
+[2026-02-17 10:55:16] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 10:55:16] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 10:55:16] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 10:55:17] Intentando conectar a 10.1.59.150
+[2026-02-17 10:58:53] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 10:58:53] 🚀 Iniciando sincronización...
+[2026-02-17 10:58:53] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 10:58:53] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 10:58:53] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 10:58:53] Intentando conectar a 10.1.59.150
+[2026-02-17 11:02:17] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 11:02:17] 🚀 Iniciando sincronización...
+[2026-02-17 11:02:17] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 11:02:17] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 11:02:17] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 11:02:17] Intentando conectar a 10.1.59.150
+[2026-02-17 11:05:49] ❌ Error al conectar o leer datos: timed out
+[2026-02-17 11:05:49] ⚠️ No hay registros para enviar.
+[2026-02-17 11:05:49] ✅ Sincronización completada.
+
+[2026-02-17 11:05:49] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-17 11:07:11] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 11:07:11] 🚀 Iniciando sincronización...
+[2026-02-17 11:07:11] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 11:07:12] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 11:07:12] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 11:07:12] Intentando conectar a 10.1.59.150
+[2026-02-17 11:10:44] ❌ Error al conectar o leer datos: timed out
+[2026-02-17 11:10:44] ⚠️ No hay registros para enviar.
+[2026-02-17 11:10:44] ✅ Sincronización completada.
+
+[2026-02-17 11:10:44] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-17 11:12:19] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 11:12:19] 🚀 Iniciando sincronización...
+[2026-02-17 11:12:19] 📤 Enviando ID del checador al servidor: 2
+[2026-02-17 11:12:19] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-02-17 11:12:19] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 11:12:19] Intentando conectar a 10.1.59.151
+[2026-02-17 11:12:19] Usuarios en el dispositivo: 157
+[2026-02-17 11:12:22] ✅ Se extrajeron 190 registros de los últimos 40 días.
+[2026-02-17 11:12:22] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-17 11:12:22] ✅ Registros enviados correctamente al servidor.
+[2026-02-17 11:12:22] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":19570}
+[2026-02-17 11:12:22] ✅ Sincronización completada.
+
+[2026-02-17 11:12:22] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-17 11:12:40] 🚀 Iniciando ciclo de sincronización...
+[2026-02-17 11:12:40] 🚀 Iniciando sincronización...
+[2026-02-17 11:12:40] 📤 Enviando ID del checador al servidor: 1
+[2026-02-17 11:12:41] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-17 11:12:41] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-17 11:12:41] Intentando conectar a 10.1.59.150
+[2026-02-17 11:16:13] ❌ Error al conectar o leer datos: timed out
+[2026-02-17 11:16:13] ⚠️ No hay registros para enviar.
+[2026-02-17 11:16:13] ✅ Sincronización completada.
+
+[2026-02-17 11:16:13] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 09:08:33] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 09:08:33] 🚀 Iniciando sincronización...
+[2026-02-26 09:08:33] 📤 Enviando ID del checador al servidor: 1
+[2026-02-26 09:08:34] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-26 09:08:34] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 09:08:35] Intentando conectar a 10.1.59.150
+[2026-02-26 09:12:08] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 09:12:08] 🚀 Iniciando sincronización...
+[2026-02-26 09:12:08] 📤 Enviando ID del checador al servidor: 2
+[2026-02-26 09:12:08] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-02-26 09:12:08] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 09:12:08] Intentando conectar a 10.1.59.151
+[2026-02-26 09:12:08] Usuarios en el dispositivo: 157
+[2026-02-26 09:12:10] ✅ Se extrajeron 192 registros de los últimos 40 días.
+[2026-02-26 09:12:10] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 09:12:11] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 09:12:11] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":19776}
+[2026-02-26 09:12:11] ✅ Sincronización completada.
+
+[2026-02-26 09:12:11] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 12:01:45] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 12:01:45] 🚀 Iniciando sincronización...
+[2026-02-26 12:01:45] 📤 Enviando ID del checador al servidor: 1
+[2026-02-26 12:01:45] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-02-26 12:01:45] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 12:01:45] Intentando conectar a 10.1.59.150
+[2026-02-26 12:01:48] Usuarios en el dispositivo: 195
+[2026-02-26 12:02:33] ✅ Se extrajeron 2953 registros de los últimos 40 días.
+[2026-02-26 12:02:33] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 12:02:35] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 12:02:35] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":304044}
+[2026-02-26 12:02:35] ✅ Sincronización completada.
+
+[2026-02-26 12:02:35] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 12:51:33] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 12:51:33] 🚀 Iniciando sincronización...
+[2026-02-26 12:51:33] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 12:51:33] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 12:51:33] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 12:51:33] Intentando conectar a 192.168.1.2
+[2026-02-26 12:51:33] Usuarios en el dispositivo: 2
+[2026-02-26 12:51:33] ✅ Se extrajeron 0 registros de los últimos 40 días.
+[2026-02-26 12:51:33] ⚠️ No hay registros para enviar.
+[2026-02-26 12:51:33] ✅ Sincronización completada.
+
+[2026-02-26 12:51:33] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 12:52:11] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 12:52:11] 🚀 Iniciando sincronización...
+[2026-02-26 12:52:11] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 12:52:11] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 12:52:12] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 12:52:12] Intentando conectar a 192.168.1.2
+[2026-02-26 12:52:12] Usuarios en el dispositivo: 2
+[2026-02-26 12:52:12] ✅ Se extrajeron 0 registros de los últimos 40 días.
+[2026-02-26 12:52:12] ⚠️ No hay registros para enviar.
+[2026-02-26 12:52:12] ✅ Sincronización completada.
+
+[2026-02-26 12:52:12] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 12:54:33] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 12:54:33] 🚀 Iniciando sincronización...
+[2026-02-26 12:54:33] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 12:54:33] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 12:54:33] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 12:54:35] Intentando conectar a 192.168.1.2
+[2026-02-26 12:54:35] Usuarios en el dispositivo: 2
+[2026-02-26 12:54:35] ✅ Se extrajeron 3 registros de los últimos 40 días.
+[2026-02-26 12:54:35] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 12:54:35] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 12:54:35] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":297}
+[2026-02-26 12:54:35] ✅ Sincronización completada.
+
+[2026-02-26 12:54:35] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 13:01:34] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 13:01:34] 🚀 Iniciando sincronización...
+[2026-02-26 13:01:34] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 13:01:34] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 13:01:34] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 13:01:34] Intentando conectar a 192.168.1.2
+[2026-02-26 13:01:34] Usuarios en el dispositivo: 2
+[2026-02-26 13:01:34] ✅ Se extrajeron 3 registros de los últimos 40 días.
+[2026-02-26 13:01:34] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 13:01:34] ⚠️ Error al enviar: Código 404
+[2026-02-26 13:01:34] Respuesta del servidor: <?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+<title>Object not found!</title>
+<link rev="made" href="mailto:postmaster@localhost" />
+<style type="text/css"><!--/*--><![CDATA[/*><!--*/ 
+    body { color: #000000; background-color: #FFFFFF; }
+    a:link { color: #0000CC; }
+    p, address {margin-left: 3em;}
+    span {font-size: smaller;}
+/*]]>*/--></style>
+</head>
+
+<body>
+<h1>Object not found!</h1>
+<p>
+
+
+    The requested URL was not found on this server.
+
+  
+
+    If you entered the URL manually please check your
+    spelling and try again.
+
+  
+
+</p>
+<p>
+If you think this is a server error, please contact
+the <a href="mailto:postmaster@localhost">webmaster</a>.
+
+</p>
+
+<h2>Error 404</h2>
+<address>
+  <a href="/">22o8wy.easypanel.host</a><br />
+  <span>Apache/2.4.33 (Win32) OpenSSL/1.0.2n PHP/5.6.35</span>
+</address>
+</body>
+</html>
+
+
+[2026-02-26 13:01:34] ✅ Sincronización completada.
+
+[2026-02-26 13:01:34] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 13:01:57] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 13:01:57] 🚀 Iniciando sincronización...
+[2026-02-26 13:01:57] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 13:01:57] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 13:01:57] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 13:01:57] Intentando conectar a 192.168.1.2
+[2026-02-26 13:01:58] Usuarios en el dispositivo: 2
+[2026-02-26 13:01:58] ✅ Se extrajeron 3 registros de los últimos 40 días.
+[2026-02-26 13:01:58] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 13:01:58] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 13:01:58] Respuesta del servidor: {"id_checador":"8","conexion":"1","dias":40}
+[2026-02-26 13:01:58] ✅ Sincronización completada.
+
+[2026-02-26 13:01:58] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 13:11:39] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 13:11:39] 🚀 Iniciando sincronización...
+[2026-02-26 13:11:39] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 13:11:40] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 13:11:40] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 13:11:40] Intentando conectar a 192.168.1.2
+[2026-02-26 13:11:40] Usuarios en el dispositivo: 2
+[2026-02-26 13:11:40] ✅ Se extrajeron 3 registros de los últimos 40 días.
+[2026-02-26 13:11:40] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 13:11:41] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 13:11:41] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":297}
+[2026-02-26 13:11:41] ✅ Sincronización completada.
+
+[2026-02-26 13:11:41] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-02-26 13:31:01] 🚀 Iniciando ciclo de sincronización...
+[2026-02-26 13:31:01] 🚀 Iniciando sincronización...
+[2026-02-26 13:31:01] 📤 Enviando ID del checador al servidor: 8
+[2026-02-26 13:31:01] 📥 Respuesta del servidor: {'id_checador': '8', 'conexion': '1', 'dias': 40}
+[2026-02-26 13:31:01] ✅ Servidor activo. Días a recuperar: 40
+[2026-02-26 13:31:01] Intentando conectar a 192.168.1.2
+[2026-02-26 13:31:01] Usuarios en el dispositivo: 2
+[2026-02-26 13:31:02] ✅ Se extrajeron 5 registros de los últimos 40 días.
+[2026-02-26 13:31:02] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-02-26 13:31:02] ✅ Registros enviados correctamente al servidor.
+[2026-02-26 13:31:02] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":495}
+[2026-02-26 13:31:02] ✅ Sincronización completada.
+
+[2026-02-26 13:31:02] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-03-03 11:52:16] 🚀 Iniciando ciclo de sincronización...
+[2026-03-03 11:52:16] 🚀 Iniciando sincronización...
+[2026-03-03 11:52:16] 📤 Enviando ID del checador al servidor: 1
+[2026-03-03 11:52:17] 📥 Respuesta del servidor: {'id_checador': '1', 'conexion': '1', 'dias': 40}
+[2026-03-03 11:52:17] ✅ Servidor activo. Días a recuperar: 40
+[2026-03-03 11:52:17] Intentando conectar a 10.1.59.150
+[2026-03-03 11:52:19] Usuarios en el dispositivo: 195
+[2026-03-03 11:52:58] ✅ Se extrajeron 2940 registros de los últimos 40 días.
+[2026-03-03 11:52:58] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-03-03 11:52:59] ✅ Registros enviados correctamente al servidor.
+[2026-03-03 11:52:59] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":302707}
+[2026-03-03 11:52:59] ✅ Sincronización completada.
+
+[2026-03-03 11:52:59] 🟢 Ejecución única completada (MODO_BUCLE=False).
+[2026-03-03 11:53:40] 🚀 Iniciando ciclo de sincronización...
+[2026-03-03 11:53:40] 🚀 Iniciando sincronización...
+[2026-03-03 11:53:40] 📤 Enviando ID del checador al servidor: 2
+[2026-03-03 11:53:40] 📥 Respuesta del servidor: {'id_checador': '2', 'conexion': '1', 'dias': 40}
+[2026-03-03 11:53:40] ✅ Servidor activo. Días a recuperar: 40
+[2026-03-03 11:53:40] Intentando conectar a 10.1.59.151
+[2026-03-03 11:53:41] Usuarios en el dispositivo: 157
+[2026-03-03 11:53:43] ✅ Se extrajeron 187 registros de los últimos 40 días.
+[2026-03-03 11:53:43] 💾 Copia local guardada en envio\ultimo_envio.json
+[2026-03-03 11:53:43] ✅ Registros enviados correctamente al servidor.
+[2026-03-03 11:53:43] Respuesta del servidor: {"success":true,"message":"Registros guardados correctamente","bytes":19261}
+[2026-03-03 11:53:43] ✅ Sincronización completada.
+
+[2026-03-03 11:53:43] 🟢 Ejecución única completada (MODO_BUCLE=False).

@@ -1,0 +1,8 @@
+{
+  "server_status_url": "http://186.96.132.100/checador/server.php",
+  "server_post_url": "http://186.96.132.100/checador/registros.php",
+  "server_update_url": "http://186.96.132.100/checador/update.php",
+  "version_config": "1.1",
+  "version_py": "1.2"
+}
+

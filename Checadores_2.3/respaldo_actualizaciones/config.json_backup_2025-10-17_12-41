@@ -1,0 +1,11 @@
+{
+  "id_checador": "7",
+  "ip_checador": "10.1.59.73",
+  "server_status_url": "http://186.96.132.100/checador/server.php",
+  "server_post_url": "http://186.96.132.100/checador/registros.php",
+  "server_update_url": "http://186.96.132.100/checador/update.php",
+  "timeout": 180,
+  "log_file": "sincronizacion_log.txt",
+  "version_config": "1.0",
+  "version_py": "1.2"
+}
